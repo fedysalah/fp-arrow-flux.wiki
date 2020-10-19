@@ -4,6 +4,8 @@
 
 ## :beetle: Bug Fixes
 
+- Test  [#8](https://github.com/fedysalah/fp-arrow-flux/pull/8)
+- https://jira42.atlassian.net/secure/RapidBoard.jspa?rapidView=8&projectKey=LYCF&modal=detail&selectedIssue=LYCF-808 [#7](https://github.com/fedysalah/fp-arrow-flux/issues/7)
 - Create Release on push [#6](https://github.com/fedysalah/fp-arrow-flux/pull/6)
 
 ## :heart: Contributors
