@@ -1,5 +1,6 @@
 ## :star: New Features
 
+- https://jira42.atlassian.net/browse/LYCF-808 [#9](https://github.com/fedysalah/fp-arrow-flux/issues/9)
 - Test  [#5](https://github.com/fedysalah/fp-arrow-flux/pull/5)
 
 ## :beetle: Bug Fixes
